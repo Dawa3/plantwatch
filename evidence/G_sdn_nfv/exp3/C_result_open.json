@@ -1,0 +1,16 @@
+{
+  "fail_mode": "open",
+  "pings_sent": 240,
+  "pings_lost": 1,
+  "outages": [
+    {
+      "seq": "54-54",
+      "lost": 1,
+      "approx_ms": 50
+    }
+  ],
+  "detect_fault_ms": 39,
+  "detect_repair_ms": 43,
+  "health_probes": 100,
+  "health_failed": 0
+}

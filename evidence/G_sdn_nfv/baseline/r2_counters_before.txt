@@ -1,0 +1,20 @@
+table inet pw {
+	counter allow_https {
+		packets 6 bytes 360
+	}
+	counter allow_iperf {
+		packets 0 bytes 0
+	}
+	counter allow_api_db {
+		packets 2 bytes 120
+	}
+	counter allow_icmp {
+		packets 0 bytes 0
+	}
+	counter deny_to_data {
+		packets 0 bytes 0
+	}
+	counter deny_other {
+		packets 0 bytes 0
+	}
+}

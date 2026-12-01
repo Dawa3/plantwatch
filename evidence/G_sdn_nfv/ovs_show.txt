@@ -1,0 +1,16 @@
+014bd7bb-202e-47ec-9133-7db36e03ea15
+    Bridge pw-sdn
+        fail_mode: secure
+        datapath_type: system
+        Port s1-r2
+            Interface s1-r2
+        Port s1-vout
+            Interface s1-vout
+        Port s1-api
+            Interface s1-api
+        Port pw-sdn
+            Interface pw-sdn
+                type: internal
+        Port s1-vin
+            Interface s1-vin
+    ovs_version: "3.3.9"

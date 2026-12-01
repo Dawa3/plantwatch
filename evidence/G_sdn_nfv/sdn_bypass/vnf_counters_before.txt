@@ -1,0 +1,23 @@
+table inet pw_vnf {
+	counter c_icmp {
+		packets 4 bytes 336
+	}
+	counter c_https {
+		packets 115 bytes 24877
+	}
+	counter c_iperf {
+		packets 0 bytes 0
+	}
+	counter c_redis {
+		packets 44 bytes 4083
+	}
+	counter c_syn_limited {
+		packets 0 bytes 0
+	}
+	counter c_blocklisted {
+		packets 0 bytes 0
+	}
+	counter c_deny {
+		packets 0 bytes 0
+	}
+}

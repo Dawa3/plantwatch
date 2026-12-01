@@ -1,0 +1,20 @@
+== A. SDN policy change: quarantine plant (10.14.1.10) at the switch ==
+before   plant=200 ops=200
+install  0.020253 s (REST call incl. flow install)
+during   plant=000 ops=200
+ cookie=0x5df1, duration=2.212s, table=0, n_packets=14, n_bytes=1670, priority=200,ip,in_port=1,nw_src=10.14.1.10 actions=drop
+released plant=200 ops=200
+
+== B. NFV policy change: blocklist plant in the VNF ==
+table inet pw_vnf {
+	counter c_blocklisted {
+		packets 0 bytes 0
+	}
+}
+during   plant=000 ops=200
+table inet pw_vnf {
+	counter c_blocklisted {
+		packets 3 bytes 180
+	}
+}
+released plant=200 ops=200

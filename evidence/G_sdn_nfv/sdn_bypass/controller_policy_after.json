@@ -1,0 +1,8 @@
+{
+  "mode": "bypass",
+  "effective": "bypass",
+  "vnf_ok": true,
+  "fail_mode": "open",
+  "quarantine": [],
+  "installs": 2
+}

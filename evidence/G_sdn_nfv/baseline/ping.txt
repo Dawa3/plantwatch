@@ -1,0 +1,5 @@
+PING 10.14.2.10 (10.14.2.10) 56(84) bytes of data.
+
+--- 10.14.2.10 ping statistics ---
+50 packets transmitted, 50 received, 0% packet loss, time 9853ms
+rtt min/avg/max/mdev = 0.078/0.138/0.982/0.125 ms

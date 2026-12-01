@@ -1,0 +1,31 @@
+{
+  "label": "sdn_nfv",
+  "ping_loss_pct": 0.0,
+  "rtt_avg_ms": 0.311,
+  "rtt_mdev_ms": 0.793,
+  "tcp_mbps": 1386.8,
+  "tcp_retrans": 2051,
+  "read_keepalive": {
+    "sent": 100,
+    "ok": 100,
+    "p50_ms": 1.6,
+    "p95_ms": 3.36,
+    "p99_ms": 7.37
+  },
+  "read_new_tls": {
+    "sent": 30,
+    "ok": 30,
+    "p50_ms": 6.96,
+    "p95_ms": 13.82,
+    "p99_ms": 28.03
+  },
+  "vnf_packets_delta": {
+    "c_icmp": 100,
+    "c_https": 957,
+    "c_iperf": 632793,
+    "c_redis": 261,
+    "c_syn_limited": 0,
+    "c_blocklisted": 0,
+    "c_deny": 0
+  }
+}

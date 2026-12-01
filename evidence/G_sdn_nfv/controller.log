@@ -1,0 +1,31 @@
+{"ts": 1796093875.51, "iso": "2026-11-30T20:57:55", "event": "controller_start", "fail_mode": "open", "interval_s": 0.1, "rest": "127.0.0.1:8181"}
+{"ts": 1796093875.522, "iso": "2026-11-30T20:57:55", "event": "vnf_up", "down_ports": [], "vnf_forwarding": true}
+{"ts": 1796093875.544, "iso": "2026-11-30T20:57:55", "event": "policy_installed", "reason": "startup", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 21.7}
+{"ts": 1796093885.365, "iso": "2026-11-30T20:58:05", "event": "api_request", "method": "PUT", "path": "/mode/bypass"}
+{"ts": 1796093885.389, "iso": "2026-11-30T20:58:05", "event": "policy_installed", "reason": "api PUT /mode/bypass", "mode": "bypass", "effective": "bypass", "quarantine": [], "flows": 3, "install_ms": 23.9}
+{"ts": 1796093900.703, "iso": "2026-11-30T20:58:20", "event": "api_request", "method": "PUT", "path": "/mode/steer"}
+{"ts": 1796093900.72, "iso": "2026-11-30T20:58:20", "event": "policy_installed", "reason": "api PUT /mode/steer", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 17.3}
+{"ts": 1796093917.837, "iso": "2026-11-30T20:58:37", "event": "api_request", "method": "PUT", "path": "/mode/steer"}
+{"ts": 1796093917.855, "iso": "2026-11-30T20:58:37", "event": "policy_installed", "reason": "api PUT /mode/steer", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 18.0}
+{"ts": 1796093917.865, "iso": "2026-11-30T20:58:37", "event": "api_request", "method": "PUT", "path": "/fail/open"}
+{"ts": 1796093917.883, "iso": "2026-11-30T20:58:37", "event": "policy_installed", "reason": "api PUT /fail/open", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 17.5}
+{"ts": 1796093917.939, "iso": "2026-11-30T20:58:37", "event": "api_request", "method": "PUT", "path": "/quarantine/10.14.1.10"}
+{"ts": 1796093917.959, "iso": "2026-11-30T20:58:37", "event": "policy_installed", "reason": "api PUT /quarantine/10.14.1.10", "mode": "steer", "effective": "steer", "quarantine": ["10.14.1.10"], "flows": 6, "install_ms": 19.0}
+{"ts": 1796093920.18, "iso": "2026-11-30T20:58:40", "event": "api_request", "method": "DELETE", "path": "/quarantine/10.14.1.10"}
+{"ts": 1796093920.198, "iso": "2026-11-30T20:58:40", "event": "policy_installed", "reason": "api DELETE /quarantine/10.14.1.10", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 17.6}
+{"ts": 1796093925.712, "iso": "2026-11-30T20:58:45", "event": "vnf_down", "down_ports": [3], "vnf_forwarding": true}
+{"ts": 1796093925.734, "iso": "2026-11-30T20:58:45", "event": "policy_installed", "reason": "vnf_failed", "mode": "steer", "effective": "bypass", "quarantine": [], "flows": 3, "install_ms": 21.4}
+{"ts": 1796093927.497, "iso": "2026-11-30T20:58:47", "event": "vnf_up", "down_ports": [], "vnf_forwarding": true}
+{"ts": 1796093927.519, "iso": "2026-11-30T20:58:47", "event": "policy_installed", "reason": "vnf_recovered", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 21.5}
+{"ts": 1796093934.374, "iso": "2026-11-30T20:58:54", "event": "api_request", "method": "PUT", "path": "/fail/open"}
+{"ts": 1796093934.394, "iso": "2026-11-30T20:58:54", "event": "policy_installed", "reason": "api PUT /fail/open", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 19.1}
+{"ts": 1796093934.426, "iso": "2026-11-30T20:58:54", "event": "api_request", "method": "PUT", "path": "/mode/steer"}
+{"ts": 1796093934.441, "iso": "2026-11-30T20:58:54", "event": "policy_installed", "reason": "api PUT /mode/steer", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 15.2}
+{"ts": 1796093934.45, "iso": "2026-11-30T20:58:54", "event": "api_request", "method": "PUT", "path": "/fail/secure"}
+{"ts": 1796093934.466, "iso": "2026-11-30T20:58:54", "event": "policy_installed", "reason": "api PUT /fail/secure", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 15.9}
+{"ts": 1796093937.663, "iso": "2026-11-30T20:58:57", "event": "vnf_down", "down_ports": [3], "vnf_forwarding": true}
+{"ts": 1796093937.703, "iso": "2026-11-30T20:58:57", "event": "policy_installed", "reason": "vnf_failed", "mode": "steer", "effective": "blocked", "quarantine": [], "flows": 1, "install_ms": 39.6}
+{"ts": 1796093941.747, "iso": "2026-11-30T20:59:01", "event": "vnf_up", "down_ports": [], "vnf_forwarding": true}
+{"ts": 1796093941.779, "iso": "2026-11-30T20:59:01", "event": "policy_installed", "reason": "vnf_recovered", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 32.2}
+{"ts": 1796093952.033, "iso": "2026-11-30T20:59:12", "event": "api_request", "method": "PUT", "path": "/fail/open"}
+{"ts": 1796093952.056, "iso": "2026-11-30T20:59:12", "event": "policy_installed", "reason": "api PUT /fail/open", "mode": "steer", "effective": "steer", "quarantine": [], "flows": 5, "install_ms": 23.2}
